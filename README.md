@@ -58,6 +58,9 @@ npm run dev
 
 Open `http://localhost:3000`.
 
+The dev script uses webpack mode to avoid Turbopack path tracing issues on
+Windows user folders with non-ASCII characters.
+
 Admin panel: `http://localhost:3000/admin`.
 
 ## Build
